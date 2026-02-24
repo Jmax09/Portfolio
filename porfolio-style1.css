@@ -1,0 +1,206 @@
+   :root {
+    --sky-blue: #00B4D8;
+    --light-blue: #90E0EF;
+    --accent-blue: #0096D6;
+    --dark-text: #0A1929;
+    --light-text: #424242;
+    --white: #FFFFFF;
+    --off-white: #F8FAFB;
+    --pale-blue: #E0F4FF;
+}
+   
+   
+   .hero {
+        min-height: 70vh;
+        padding: 2rem 1rem;
+    }
+
+    .hero-content {
+        gap: 2rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2.3rem;
+    }
+
+    .subtitle {
+        font-size: 1.1rem;
+    }
+
+    .description {
+        font-size: 1rem;
+    }
+
+    .cta-buttons {
+        gap: 0.8rem;
+    }
+
+    .btn {
+        padding: 0.9rem 1.8rem;
+        font-size: 0.95rem;
+    }
+
+    .hero-image {
+        min-width: 250px;
+    }
+
+    .hero-image img {
+        max-width: 280px;
+    }
+
+    .page-header {
+        padding: 3rem 1rem;
+    }
+
+    .page-header h1 {
+        font-size: 2.2rem;
+    }
+
+    .quick-about h2,
+    .about-text h2,
+    .skills-section h2,
+    .values-section h2,
+    .contact-intro h2,
+    .projects-hero h2 {
+        font-size: 2rem;
+    }
+
+    .about-content {
+        gap: 1.5rem;
+    }
+
+    .about-image
+    .about-text {
+        min-width: 100%;
+    }
+
+    .about-image img {
+        max-width: 300px;
+
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-item,
+    .project-card,
+    .contact-card {
+        padding: 1.5rem;
+    }
+
+
+@media (max-width: 480px) {
+    .nav-container {
+        padding: 1rem 1.5rem;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .hero {
+        min-height: 60vh;
+        padding: 1.5rem 1rem;
+    }
+
+    .hero-text h1 {
+        font-size: 1.8rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .description {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero-image {
+        min-width: 100%;
+    }
+
+    .hero-image img {
+        max-width: 200px;
+    }
+
+    .hero-image::after {
+        width: 250px;
+        height: 250px;
+    }
+
+    .quick-about {
+        padding: 2.5rem 1rem;
+    }
+
+    .quick-about h2 {
+        font-size: 1.8rem;
+    }
+
+    .quick-about p {
+        font-size: 1rem;
+    }
+
+    .page-header {
+        padding: 2rem 1rem;
+    }
+
+    .page-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .page-header p {
+        font-size: 1rem;
+    }
+
+    .projects-section,
+    .about-section,
+    .contact-section,
+    .skills-section,
+    .values-section {
+        padding: 2rem 1rem;
+    }
+
+    .project-card,
+    .contact-card,
+    .skill-item {
+        padding: 1.2rem;
+    }
+
+    .project-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .project-icon {
+        font-size: 2.5rem;
+    }
+
+    .contact-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .contact-icon img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .contact-message {
+        padding: 1.5rem;
+    }
+
+    .contact-message h3 {
+        font-size: 1.3rem;
+    }
+
+    footer {
+        padding: 1.5rem 1rem;
+        font-size: 0.95rem;
+    }
+}
